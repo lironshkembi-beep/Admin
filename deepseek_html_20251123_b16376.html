@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Albanian Students Bremen - Study Packages</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Language Switcher -->
+    <div class="language-switcher">
+        <button onclick="changeLanguage('de')">🇩🇪 DE</button>
+        <button onclick="changeLanguage('en')">🇬🇧 EN</button>
+        <button onclick="changeLanguage('sq')">🇦🇱 SQ</button>
+    </div>
+
+    <!-- Navigation -->
+    <header>
+        <nav>
+            <div class="logo">
+                <h2>🇦🇱 Albanian Students Bremen</h2>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" data-translate="nav_home">Start</a></li>
+                <li><a href="#packages" data-translate="nav_packages">Packages</a></li>
+                <li><a href="#services" data-translate="nav_services">Services</a></li>
+                <li><a href="#contact" data-translate="nav_contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 data-translate="hero_title">Your Start in Bremen 🇩🇪</h1>
+            <p data-translate="hero_subtitle">All-in-One Packages for Students from Albania</p>
+            <p class="highlight" data-translate="hero_highlight">From language visa to university place!</p>
+            <button class="cta-button" onclick="scrollToPackages()" data-translate="hero_button">View Packages</button>
+        </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section id="packages" class="packages-section">
+        <div class="container">
+            <h2 data-translate="packages_title">Choose Your Perfect Package</h2>
+            <p class="subtitle" data-translate="packages_subtitle">Three customized solutions for your success in Germany</p>
+            
+            <div class="packages-grid">
+                <!-- Package 1 -->
+                <div class="package-card">
+                    <div class="package-badge" data-translate="package1_badge">Language Visa</div>
+                    <div class="package-header">
+                        <h3 data-translate="package1_title">Language Visa Package</h3>
+                        <div class="price">€300</div>
+                        <p class="package-note" data-translate="package1_note">For language school interested</p>
+                    </div>
+                    
+                    <div class="package-features">
+                        <div class="feature">
+                            <span class="icon">✓</span>
+                            <span data-translate="package1_feature1">Free initial consultation</span>
+                        </div>
+                        <div class="feature">
+                            <span class="icon">✓</span>
+                            <span data-translate="package1_feature2">Language school search & placement</span>
+                        </div>
+                        <div class="feature">
+                            <span class="icon">✓</span>
+                            <span data-translate="package1_feature3">Visa application assistance</span>
+                        </div>
+                        <div class="feature">
+                            <span class="icon">✓</span>
+                            <span data-translate="package1_feature4">Document check</span>
+                        </div>
+                        <div class="feature">
+                            <span class="icon">✓</span>
+                            <span data-translate="package1_feature5">Embassy appointment preparation</span>
+                        </div>
+                    </div>
+
+                    <div class="discount-section">
+                        <input type="text" id="discountCode1" data-translate="discount_placeholder" placeholder="Enter discount code">
+                        <button onclick="applyDiscount(1)" data-translate="discount_button">Apply</button>
+                    </div>
+
+                    <div class="payment-info">
+                        <p data-translate="payment_info">💰 Payment by invoice only</p>
+                    </div>
+
+                    <button class="buy-button" onclick="buyPackage(1)">
+                        <span data-translate="buy_button">Buy Now -</span> <span class="final-price">€300</span>
+                    </button>
+                </div>
+
+                <!-- Package 2 -->
+                <div class="package-card popular">
+                    <div class="package-badge" data-translate="package2_badge">Direct to University</div>
+                    <div class="package-header">
+                        <h3 data-translate="package2_title">Study Preparation Package</h3>
+                        <div class="price">€500</div>
+                        <p class="package-note" data-translate="package2_note">For students with C1 certificate</p>
+                    </div>
+                    
+                    <div class="package-features">
+                        <div class="feature">
+                            <span class="icon">✓</span>
+                            <span data-translate="package2_feature1">Free initial consultation</span>
+                        </div>
+                        <div class="feature">
+                            <span class="icon">✓</span>
+                            <span data-translate="package2_feature2">University search & selection</span>
+                        </div>
+                        <div class="feature">
+                            <span class="icon">✓</span>
+                            <span data-translate="package2_feature3">Application documents preparation</span>
+                        </div>
+                        <div class="feature">
+                            <span class="icon">✓</span>
+                            <span data-translate="package2_feature4">Motivation letter help</span>
+                        </div>
+                        <div class="feature">
+                            <span class="icon">✓</span>
+                            <span data-translate="package2_feature5">CV optimization</span>
+                        </div>
+                        <div class="feature">
+                            <span class="icon">✓</span>
+                            <span data-translate="package2_feature6">Study visa application</span>
+                        </div>
+                        <div class="feature">
+                            <span class="icon">✓</span>
+                            <span data-translate="package2_feature7">Application deadlines management</span>
+                        </div>
+                    </div>
+
+                    <div class="discount-section">
+                        <input type="text" id="discountCode2" data-translate="discount_placeholder" placeholder="Enter discount code">
+                        <button onclick="applyDiscount(2)" data-translate="discount_button">Apply</button>
+                    </div>
+
+                    <div class="payment-info">
+                        <p data-translate="payment_info">💰 Payment by invoice only</p>
+                    </div>
+
+                    <button class="buy-button" onclick="buyPackage(2)">
+                        <span data-translate="buy_button">Buy Now -</span> <span class="final-price">€500</span>
+                    </button>
+                </div>
+
+                <!-- Package 3 -->
+                <div class="package-card premium">
+                    <div class="package-badge" data-translate="package3_badge">All-Inclusive</div>
+                    <div class="package-header">
+                        <h3 data-translate="package3_title">Full Support Package</h3>
+                        <div class="price">€700</div>
+                        <p class="package-note" data-translate="package3_note">Complete support</p>
+                    </div>
+                    
+                    <div class="package-features">
+                        <div class="feature">
+                            <span class="icon">✓</span>
+                            <span><strong data-translate="package3_feature1">Everything from Package 1 & 2</strong></span>
+                        </div>
+                        <div class="feature">
+                            <span class="icon">✓</span>
+                            <span data-translate="package3_feature2">Personal accompaniment to immigration office</span>
+                        </div>
+                        <div class="feature">
+                            <span class="icon">✓</span>
+                            <span data-translate="package3_feature3">Apartment search in Bremen</span>
+                        </div>
+                        <div class="feature">
+                            <span class="icon">✓</span>
+                            <span data-translate="package3_feature4">Registration at residents registration office</span>
+                        </div>
+                        <div class="feature">
+                            <span class="icon">✓</span>
+                            <span data-translate="package3_feature5">Bank account opening help</span>
+                        </div>
+                        <div class="feature">
+                            <span class="icon">✓</span>
+                            <span data-translate="package3_feature6">Health insurance consultation</span>
+                        </div>
+                        <div class="feature">
+                            <span class="icon">✓</span>
+                            <span data-translate="package3_feature7">24/7 emergency support</span>
+                        </div>
+                    </div>
+
+                    <div class="discount-section">
+                        <input type="text" id="discountCode3" data-translate="discount_placeholder" placeholder="Enter discount code">
+                        <button onclick="applyDiscount(3)" data-translate="discount_button">Apply</button>
+                    </div>
+
+                    <div class="payment-info">
+                        <p data-translate="payment_info">💰 Payment by invoice only</p>
+                    </div>
+
+                    <button class="buy-button" onclick="buyPackage(3)">
+                        <span data-translate="buy_button">Buy Now -</span> <span class="final-price">€700</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="discount-note" data-translate="discount_codes">
+                *Discount codes: KAMELA15, WELCOME10, STUDENT10, BREMEN10, ALBANIA10
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 data-translate="contact_title">Free Initial Consultation</h2>
+            <p class="contact-subtitle" data-translate="contact_subtitle">We help you choose the right package!</p>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <h3>📞 Phone/WhatsApp</h3>
+                    <p>+49 123 456 789</p>
+                </div>
+                <div class="contact-item">
+                    <h3>📧 Email</h3>
+                    <p>info@albanian-students-bremen.de</p>
+                </div>
+                <div class="contact-item">
+                    <h3 data-translate="contact_hours">Consultation Hours</h3>
+                    <p data-translate="contact_monfri">Mon-Fri: 9:00-18:00</p>
+                    <p data-translate="contact_sat">Sat: 10:00-14:00</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p data-translate="footer_copyright">&copy; 2024 Albanian Students Bremen. All rights reserved.</p>
+            <p data-translate="footer_tagline">Your reliable partner for starting studies in Germany</p>
+        </div>
+    </footer>
+
+    <script src="translations.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
